@@ -1,3 +1,5 @@
+//use backend::models::player::Player;
+
 fn main() {
-    println!("Hello, world!");
+    println!("Démarrage du Serveur API 'Projet Talents'...");
 }
